@@ -1,0 +1,109 @@
+/* ================= SECTION ================= */
+.differentiators-section {
+  background: #ffffff;
+  padding: 100px 8%;
+  font-family: "Helvetica Neue", "Montserrat", "Roboto", "Avenir", sans-serif;
+}
+
+/* ================= HEADER ================= */
+.differentiators-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.differentiators-header h2 {
+  font-size: 36px;
+  font-weight: 300;
+  letter-spacing: 3px;
+  color: #1c2833;
+  text-transform: uppercase;
+}
+
+/* Saudi badge */
+.saudi-badge {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.saudi-badge span {
+  font-size: 14px;
+  color: #4682b4;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.saudi-badge img {
+  height: 40px;
+}
+
+/* ================= GRID ================= */
+.differentiators-grid {
+  display: grid;
+  grid-template-columns: 1fr 300px 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+/* ================= COLUMNS ================= */
+.diff-column {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* ================= ITEM ================= */
+.diff-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.diff-item img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+.diff-item p {
+  font-size: 14px;
+  color: #1c2833;
+  font-weight: 300;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* ================= CENTER GLASS ================= */
+.diff-center {
+  display: flex;
+  justify-content: center;
+}
+
+.glass-circle {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at top,
+    rgba(167, 216, 240, 0.6),
+    rgba(0, 191, 255, 0.35),
+    rgba(28, 40, 51, 0.1)
+  );
+  box-shadow:
+    0 0 40px rgba(0, 191, 255, 0.4),
+    inset 0 0 30px rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .differentiators-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .diff-center {
+    margin: 60px 0;
+  }
+}

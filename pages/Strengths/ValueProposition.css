@@ -1,0 +1,119 @@
+/* ================= ROOT ================= */
+
+.value-proposition-section {
+  padding: 90px 40px;
+  background: #1c2833; /* Deep Navy */
+  font-family:
+    "Helvetica Neue",
+    "Montserrat",
+    "Futura",
+    "Roboto",
+    "Avenir",
+    Arial,
+    sans-serif;
+}
+
+/* ================= HEADING ================= */
+
+.vp-heading {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  margin-bottom: 60px;
+  color: #ffffff; /* Crystal White */
+  text-transform: uppercase;
+}
+
+/* ================= GRID ================= */
+
+.vp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+/* ================= CARD ================= */
+
+.vp-card {
+  min-height: 120px;
+  padding: 20px;
+  border-radius: 8px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  background: linear-gradient(
+    135deg,
+    #a7d8f0,
+    #d9d9d9
+  ); /* Ice Blue → Frost Gray */
+
+  color: #1c2833;
+  font-size: 15px;
+  letter-spacing: 1px;
+  line-height: 1.5;
+  text-transform: uppercase;
+
+  backdrop-filter: blur(6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+
+  opacity: 0;
+  transform: translateY(25px);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+/* ================= TEXT ================= */
+
+.vp-card span {
+  font-weight: 300;
+}
+
+/* ================= HOVER (GLASS EFFECT) ================= */
+
+.vp-card:hover {
+  background: linear-gradient(
+    135deg,
+    #00bfff,
+    #4682b4
+  ); /* Cyan Glow → Steel Blue */
+
+  color: #ffffff;
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0, 191, 255, 0.35);
+  transition: all 0.4s ease;
+}
+
+/* ================= ANIMATION ================= */
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px) {
+  .vp-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .vp-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vp-heading {
+    font-size: 24px;
+  }
+
+  .vp-card {
+    font-size: 14px;
+  }
+}
